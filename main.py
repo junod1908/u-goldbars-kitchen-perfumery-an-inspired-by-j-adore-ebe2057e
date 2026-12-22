@@ -29,15 +29,8 @@ METHOD = (
     "patch-test on inner arm 24 h before use. Wears as a bright pear-melon "
     "opening, lush floral heart and soft musk-vanilla dry-down."
 )
-ENTRY = "\n".join(
-    [
-        "Amber Bloom \u2014 original inspired-by blend of J'adore's public notes (10 ml)",
-        BASE,
-        HEART,
-        TOP,
-        METHOD,
-    ]
-)
+TITLE_LINE = "Amber Bloom \u2014 original inspired-by blend of J'adore's public notes (10 ml)"
+ENTRY = "\n".join([TITLE_LINE, BASE, HEART, TOP, METHOD])
 
 
 def main() -> None:

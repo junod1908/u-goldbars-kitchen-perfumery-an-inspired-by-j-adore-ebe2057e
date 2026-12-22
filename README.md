@@ -6,6 +6,12 @@
 
 Amber Bloom: a beginner DIY perfume recipe inspired by J'adore's public notes, with drop amounts for all 18 notes in one 10 ml bottle.
 
+## The blend
+
+Forty drops across base, heart and top, topped with perfumer's alcohol,
+then left alone for a fortnight so the florals settle into the musk.
+The recipe is written to `/output/entry.txt` when the program runs.
+
 ## Run it
 
 ```sh
