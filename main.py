@@ -20,7 +20,7 @@ HEART = (
 TOP = (
     "Top: pear fragrance oil 2, melon fragrance oil 1, "
     "magnolia fragrance oil 2, peach fragrance oil 2, "
-    "mandarin essential oil 2, bergamot essential oil 3."
+    "mandarin essential oil 2, bergamot FCF essential oil 3."
 )
 METHOD = (
     "With a dropper, add base, heart, then top to a clean 10 ml bottle; "
